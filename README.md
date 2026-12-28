@@ -1,4 +1,7 @@
 # My First Game 
+
+![Screenshot](My_First_Game.png)
+
 My very first game, made with Python and pygame-ce.
 
 This is a simple space shooter. I made this in my first Programming class during my first year of college.
